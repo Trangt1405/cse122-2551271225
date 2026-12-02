@@ -1,0 +1,103 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #333333;
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+}
+
+/* Dải tiêu đề trang: nền hồng nhạt mờ dần sang trắng */
+.dai-tieu-de {
+  padding: 13px 30px;
+  background: linear-gradient(to right, #FBE3E8, #FCEFEC 45%, #FFFFFF 90%);
+  border-bottom: 2px solid #DA9089;
+}
+
+.dai-tieu-de h1 {
+  margin: 0;
+  color: #C8102E;
+  font-size: 28px;
+}
+
+.trang {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 16px 36px;
+}
+
+/* Thanh tiêu đề đỏ "Công nghệ dầu gội..." */
+.tieu-de-chinh {
+  margin: 0;
+  padding: 12px 20px;
+  background: #C8102E;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 19px;
+}
+
+/* Thanh phụ hồng nhạt */
+.tieu-de-phu {
+  margin: 0;
+  padding: 8px 20px;
+  background: #FBE3E8;
+  color: #C8102E;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* Thân bài: 2 cột, vạch phân cách dọc ở giữa */
+.than-bai {
+  display: flex;
+  padding: 18px 22px 22px;
+  background: #FFFFFF;
+}
+
+.cot-trai {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: 46%;
+  padding-right: 22px;
+  border-right: 1px solid #F0CDD4;
+}
+
+.cot-phai {
+  width: 54%;
+  padding-left: 18px;
+}
+
+.muc {
+  margin: 0 0 8px;
+  color: #C8102E;
+  font-size: 14px;
+}
+
+.muc::before { content: "\25A1  "; }
+
+.ds {
+  margin: 0 0 16px;
+  padding-left: 18px;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.ds li { margin-bottom: 6px; }
+
+.anh-san-pham {
+  float: right;
+  width: 135px;
+  margin: 0 0 10px 10px;
+}
+
+@media (max-width: 640px) {
+  .than-bai { flex-direction: column; }
+  .cot-trai {
+    width: 100%;
+    padding: 0 0 16px;
+    margin-bottom: 16px;
+    border-right: none;
+    border-bottom: 1px solid #F0CDD4;
+  }
+  .cot-phai { width: 100%; padding-left: 0; }
+}
