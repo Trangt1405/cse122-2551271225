@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 36px 16px 48px;
+  background: #ffffff;
+  font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  color: #111111;
+}
+
+.trang-hoa {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.trang-hoa h1 {
+  margin: 0 0 24px;
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+}
+
+.noi-dung {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.anh-hoa {
+  width: 170px;
+  height: auto;
+  flex: 0 0 170px;
+  border-radius: 8px;
+}
+
+.cot-phai {
+  flex: 1;
+}
+
+.cot-phai h2 {
+  display: inline-block;
+  margin: 0 0 12px;
+  padding: 3px 10px;
+  background: #FFCCCC;
+  color: #C2185B;
+  font-size: 17px;
+}
+
+.cot-phai ul {
+  margin: 0 0 20px;
+  padding-left: 24px;
+  font-size: 15.5px;
+  line-height: 1.5;
+}
+
+.cot-phai li {
+  margin-bottom: 8px;
+}
+
+.ds-vuong {
+  list-style: square;
+}
+
+.ds-tron {
+  list-style: circle;
+}
+
+.ban-quyen {
+  margin: 30px 0 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+.ban-quyen a {
+  color: #0000EE;
+}
+
+@media (max-width: 560px) {
+  .noi-dung {
+    gap: 16px;
+  }
+
+  .anh-hoa {
+    flex: 0 0 32%;
+    width: 32%;
+  }
+
+  .trang-hoa h1 {
+    font-size: 22px;
+  }
+
+  .cot-phai ul {
+    padding-left: 18px;
+  }
+}
