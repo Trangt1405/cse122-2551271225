@@ -1,0 +1,78 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: #0F172A;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+/* Vỏ máy tính */
+.may-tinh {
+  width: 320px;
+  padding: 18px;
+  background: #111827;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Màn hình xanh rêu, chữ xanh lá, phông monospace, căn phải */
+.man-hinh {
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  background: #022c22;
+  border-radius: 10px;
+  color: #4ade80;
+  font-family: Consolas, "Courier New", monospace;
+  text-align: right;
+  overflow: hidden;
+}
+
+.phep-tinh {
+  min-height: 22px;
+  font-size: 16px;
+  word-wrap: break-word;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: bold;
+}
+
+/* Bàn phím lưới 4 cột x 5 hàng */
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.ban-phim button {
+  padding: 13px 0;
+  border: none;
+  border-radius: 8px;
+  background: #25313f;
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.ban-phim .phep-toan {
+  background: #0d6efd;
+}
+
+.ban-phim .nut-c {
+  background: #dc2626;
+}
+
+.ban-phim .nut-bang {
+  background: #16a34a;
+}
+
+.ban-phim .nut-khong {
+  grid-column: span 2;
+}
