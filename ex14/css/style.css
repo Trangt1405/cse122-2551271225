@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #FFFFFF;
+  color: #333;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+/* Dải tiêu đề xanh lá, chữ vàng */
+.dau-trang {
+  padding: 18px;
+  background: #2E7D32;
+  text-align: center;
+}
+
+.dau-trang h1 {
+  margin: 0;
+  color: #FFEB3B;
+  font-size: 20px;
+}
+
+/* Đoạn dẫn nhập in nghiêng, kẻ ngăn cách bên dưới */
+.dan-nhap {
+  margin: 0;
+  padding: 14px 24px;
+  border-bottom: 1px solid #e0e6df;
+  color: #1b5e20;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* Lưới 3 cột × 2 hàng */
+.luoi-ky-quan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px 24px;
+}
+
+/* Thẻ kỳ quan */
+.the {
+  border: 1px solid #e0e6df;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+
+.the img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 3px solid #2E7D32;
+}
+
+.the h3 {
+  margin: 0;
+  padding: 10px 12px 4px;
+  color: #2E7D32;
+  font-size: 14px;
+}
+
+.the p {
+  margin: 0;
+  padding: 0 12px 12px;
+  color: #555;
+  font-size: 11.5px;
+  line-height: 1.45;
+}
