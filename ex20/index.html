@@ -45,5 +45,13 @@
       </div>
     </div>
   </div>
+
+  <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng cho Wave -->
+  <svg class="dinh-nghia" width="0" height="0" aria-hidden="true">
+    <filter id="song">
+      <feTurbulence type="turbulence" baseFrequency="0.012 0.045" numOctaves="2" seed="4" result="nhieu"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="16" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+  </svg>
 </body>
 </html>
