@@ -6,13 +6,13 @@ Kho bài tập môn **CSE122 – Lập trình Web** (HTML, CSS, JavaScript). M�
 
 - Bộ sưu tập bài tập thực hành của học phần **CSE122 – Lập trình Web**, mỗi bài một thư mục `exNN/`.
 - Nội dung trải dài từ HTML cơ bản (tiêu đề, đoạn văn, danh sách, bảng, liên kết, hình ảnh), biểu mẫu (form), bố cục CSS (float, flexbox, grid), giao diện responsive (`@media`), hiệu ứng hình ảnh (CSS filter, hover, transition) đến JavaScript thuần (in lịch, máy tính, to-do list, kiểm tra dữ liệu biểu mẫu, chế độ tối/sáng...).
-- Các trang chỉ dùng HTML, CSS, JavaScript thuần; riêng Bài 25 đến Bài 29 dùng Bootstrap 6 nạp qua CDN.
+- Các trang chỉ dùng HTML, CSS, JavaScript thuần; riêng Bài 25 đến Bài 30 dùng Bootstrap 6 nạp qua CDN.
 
 ## Structure
 
 ```text
 cse122-2551271225/
-├── ex01/ … ex29/        # mỗi bài tập là một thư mục riêng
+├── ex01/ … ex30/        # mỗi bài tập là một thư mục riêng
 │   ├── index.html       # trang chính của bài
 │   ├── css/style.css    # tệp định dạng
 │   ├── js/script.js     # JavaScript (các bài có xử lý)
@@ -53,6 +53,7 @@ cse122-2551271225/
 | ex27 | Danh lam thắng cảnh (Card, Dialog & Accordion) |
 | ex28 | Khám phá điểm đến (Carousel & Tabs) |
 | ex29 | Bảng kết quả học tập (Bảng dữ liệu & Phân trang) |
+| ex30 | Bảng điều khiển quản trị Admin Dashboard (Sidebar, Progress & List Group) |
 
 ## Screenshots
 
