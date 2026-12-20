@@ -11,6 +11,40 @@
   <div class="container">
     <div class="card club-card shadow-sm mx-auto">
       <div class="card-header bg-success fg-contrast-success fw-bold fs-lg">Đăng ký Câu lạc bộ Lập trình Web</div>
+      <div class="card-body p-7">
+        <form id="formClb" class="row g-5" data-bs-validate>
+          <div class="col-12 md:col-6">
+            <div class="form-field">
+              <label class="form-label fw-semibold" for="hoTen">Họ và tên</label>
+              <input type="text" id="hoTen" name="hoTen" class="form-control" placeholder="Nguyễn Văn A" required>
+            </div>
+          </div>
+          <div class="col-12 md:col-6">
+            <div class="form-field">
+              <label class="form-label fw-semibold" for="maSv">Mã sinh viên</label>
+              <input type="text" id="maSv" name="maSv" class="form-control" placeholder="2251172001" required>
+            </div>
+          </div>
+
+          <div class="col-12 md:col-6">
+            <div class="form-field">
+              <label class="form-label fw-semibold" for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="sv@tlu.edu.vn" required>
+            </div>
+          </div>
+          <div class="col-12 md:col-6">
+            <div class="form-field">
+              <label class="form-label fw-semibold" for="lop">Lớp</label>
+              <select id="lop" name="lop" class="form-control">
+                <option value="64KTPM1">64KTPM1</option>
+                <option value="64KTPM2">64KTPM2</option>
+                <option value="64NT1">64NT1</option>
+                <option value="64HTTT1">64HTTT1</option>
+              </select>
+            </div>
+          </div>
+        </form>
+      </div>
     </div>
   </div>
 </body>
