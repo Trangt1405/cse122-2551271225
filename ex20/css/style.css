@@ -24,3 +24,57 @@ body {
   align-items: center;
   gap: 28px;
 }
+
+/* Khung trưng bày ảnh */
+.khung-anh {
+  width: 460px;
+  max-width: 100%;
+  padding: 14px 16px 18px;
+  background: #1c2226;
+  border-radius: 12px;
+}
+
+.khung-anh .anh {
+  display: block;
+  width: 100%;
+  border-radius: 6px;
+  transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+/* Chữ nghệ thuật ánh kim */
+.tieu-de-nghe {
+  margin: 10px 0 0;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  font-style: italic;
+  font-size: 26px;
+  background: linear-gradient(180deg, #ffefb8 0%, #f0cf72 35%, #c9971c 70%, #8a6410 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Thanh điều khiển 13 nút */
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 680px;
+}
+
+.thanh-nut label {
+  padding: 8px 14px;
+  background: #2b3138;
+  border-radius: 8px;
+  color: #cfd6dd;
+  font-size: 14px;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.thanh-nut label:hover {
+  background: #363d45;
+}
