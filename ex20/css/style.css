@@ -78,3 +78,21 @@ body {
 .thanh-nut label:hover {
   background: #363d45;
 }
+
+/* Nút đang chọn sáng màu xanh */
+#r-gray:checked ~ .san-dien label[for="r-gray"],
+#r-xray:checked ~ .san-dien label[for="r-xray"],
+#r-invert:checked ~ .san-dien label[for="r-invert"],
+#r-fliph:checked ~ .san-dien label[for="r-fliph"],
+#r-flipv:checked ~ .san-dien label[for="r-flipv"],
+#r-glow:checked ~ .san-dien label[for="r-glow"],
+#r-shadow:checked ~ .san-dien label[for="r-shadow"],
+#r-boldshadow:checked ~ .san-dien label[for="r-boldshadow"],
+#r-dropshadow:checked ~ .san-dien label[for="r-dropshadow"],
+#r-blur:checked ~ .san-dien label[for="r-blur"],
+#r-wave:checked ~ .san-dien label[for="r-wave"],
+#r-mask:checked ~ .san-dien label[for="r-mask"],
+#r-alpha:checked ~ .san-dien label[for="r-alpha"] {
+  background: #0d6efd;
+  color: #FFFFFF;
+}
