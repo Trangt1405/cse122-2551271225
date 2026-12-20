@@ -32,3 +32,44 @@ body {
   margin: 0 auto;
   padding: 24px 20px 32px;
 }
+
+/* Thanh đầu trang: tiêu đề + nút gạt */
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 16px;
+  background: var(--nhan);
+  cursor: pointer;
+  transition: background-color 0.35s ease;
+}
+
+.cong-gat .cham {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  transition: transform 0.35s ease;
+}
+
+body.toi .cong-gat .cham {
+  transform: translateX(32px);
+}
