@@ -31,3 +31,29 @@ body {
   border-radius: 8px;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
 }
+
+/* Tiêu đề vàng đồng, bóng đổ kép nổi khối */
+.noi-dung h1 {
+  margin: 0 0 14px;
+  color: #C9A227;
+  font-size: 28px;
+  font-weight: 700;
+  text-shadow: 1px 1px 0 #e5d6a0, 3px 3px 6px rgba(0, 0, 0, 0.45);
+}
+
+/* Khung nội dung viền nét đứt */
+.khung {
+  padding: 18px 24px;
+  border: 2px dashed #E07B00;
+  border-radius: 8px;
+}
+
+.khung p {
+  margin: 0 0 18px;
+  font-size: 18px;
+  line-height: 1.65;
+}
+
+.khung p:last-child {
+  margin-bottom: 0;
+}
