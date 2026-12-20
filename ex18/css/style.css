@@ -27,3 +27,38 @@ body {
   font-size: 0.6em;
   font-weight: 400;
 }
+
+/* Bố cục bài báo 2 cột: nội dung 2fr, ảnh 1fr */
+.cot-bai {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.cot-bai p {
+  margin: 0 0 12px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* Drop cap cho đoạn văn đầu tiên */
+.cot-bai p:first-of-type::first-letter {
+  float: left;
+  margin: 2px 8px 0 0;
+  color: #E65100;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.85;
+}
+
+.cot-bai p:last-child {
+  margin-bottom: 0;
+}
+
+.cot-bai img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
