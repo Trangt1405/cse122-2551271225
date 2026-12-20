@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #1f2937;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+.trang {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 30px 24px 42px;
+}
+
+.tieu-de {
+  margin-bottom: 22px;
+  text-align: center;
+}
+
+.tieu-de h1 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 23px;
+}
+
+.tieu-de p {
+  margin: 0;
+  color: #8a97a8;
+  font-size: 13px;
+}
+
+.thu-vien {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
