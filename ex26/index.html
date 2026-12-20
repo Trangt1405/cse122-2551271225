@@ -43,6 +43,41 @@
               </select>
             </div>
           </div>
+
+          <div class="col-12 form-group">
+            <label class="form-label fw-semibold">Kỹ năng yêu thích</label>
+            <div class="d-flex flex-wrap gap-7">
+              <div class="form-field">
+                <input type="radio" class="radio" id="knHtml" name="kn" value="HTML5 / CSS3" checked>
+                <label for="knHtml">HTML5 / CSS3</label>
+              </div>
+              <div class="form-field">
+                <input type="radio" class="radio" id="knJs" name="kn" value="JavaScript">
+                <label for="knJs">JavaScript</label>
+              </div>
+              <div class="form-field">
+                <input type="radio" class="radio" id="knBs" name="kn" value="Bootstrap 6">
+                <label for="knBs">Bootstrap 6</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="form-field">
+              <label class="form-label fw-semibold" for="mucTieu">Mục tiêu tham gia</label>
+              <textarea id="mucTieu" name="mucTieu" class="form-control" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+            </div>
+          </div>
+
+          <div class="col-12 form-field">
+            <input type="checkbox" class="check" id="camKet" name="camKet" checked required>
+            <label for="camKet">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
+          </div>
+
+          <div class="col-12 text-end">
+            <button type="reset" class="btn-solid theme-secondary me-3">Nhập lại</button>
+            <button type="submit" class="btn-solid theme-success">Đăng ký ngay</button>
+          </div>
         </form>
       </div>
     </div>
