@@ -60,3 +60,51 @@ body {
   transform: translateY(-6px);
   box-shadow: 0 10px 22px rgba(15, 23, 42, 0.14);
 }
+
+/* Gói nổi bật ở giữa */
+.plan.hot {
+  border: 2px solid #4F46E5;
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.22);
+  transform: translateY(-10px);
+}
+
+.plan.hot:hover {
+  transform: translateY(-14px);
+}
+
+.nhan {
+  align-self: center;
+  padding: 4px 12px;
+  background: #E0E7FF;
+  border-radius: 999px;
+  color: #4338CA;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.plan h2 {
+  margin: 10px 0 4px;
+  color: #1E293B;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.gia {
+  margin: 0 0 14px;
+  color: #0F172A;
+}
+
+.gia strong {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.gia span {
+  margin-left: 4px;
+  color: #94A3B8;
+  font-size: 12px;
+  font-weight: 400;
+}
