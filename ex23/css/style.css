@@ -77,3 +77,15 @@ body {
 .o-anh:hover .lop-phu {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0) 34%, rgba(0, 0, 0, 0.78) 100%);
 }
+
+@media (max-width: 760px) {
+  .thu-vien {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .thu-vien {
+    grid-template-columns: 1fr;
+  }
+}
