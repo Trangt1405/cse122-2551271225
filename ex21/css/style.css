@@ -18,3 +18,54 @@ body {
   align-content: start;
   min-height: 100vh;
 }
+
+/* 1. Banner trên cùng */
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 96px;
+  padding: 10px 16px;
+  background: #C62828 url("../images/Nen_banner.jpg") no-repeat center / 100% 100%;
+  color: #FFFFFF;
+}
+
+.banner img {
+  display: block;
+  height: 62px;
+  width: auto;
+}
+
+.banner h1 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* 2. Menu dọc bên trái */
+.menu {
+  grid-area: menu;
+  padding: 6px 0;
+  background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+}
+
+.menu a {
+  display: block;
+  padding: 9px 14px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.18);
+  color: #FFFFFF;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.menu a:last-child {
+  border-bottom: none;
+}
+
+.menu a:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
