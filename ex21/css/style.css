@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #FFFFFF url("../images/background.gif") repeat;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  color: #222222;
+}
+
+/* Bản đồ vùng 4 khu vực */
+.cong-thong-tin {
+  display: grid;
+  grid-template-columns: 200px 1fr 170px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  align-content: start;
+  min-height: 100vh;
+}
