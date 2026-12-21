@@ -96,3 +96,27 @@ body {
   background: #0d6efd;
   color: #FFFFFF;
 }
+
+/* 1. Gray – ảnh xám (mặc định) */
+#r-gray:checked ~ .san-dien .anh { filter: grayscale(1); }
+
+/* 2. Xray – âm bản xám */
+#r-xray:checked ~ .san-dien .anh { filter: grayscale(1) invert(0.9); }
+
+/* 3. Invert – đảo màu */
+#r-invert:checked ~ .san-dien .anh { filter: invert(1); }
+
+/* 4. FlipH – lật ngang */
+#r-fliph:checked ~ .san-dien .anh { transform: scaleX(-1); }
+
+/* 5. FlipV – lật dọc */
+#r-flipv:checked ~ .san-dien .anh { transform: scaleY(-1); }
+
+/* 6. Glow – phát sáng */
+#r-glow:checked ~ .san-dien .anh { filter: drop-shadow(0 0 16px rgba(255, 214, 90, 0.95)); }
+
+/* 7. Shadow – bóng mờ */
+#r-shadow:checked ~ .san-dien .anh { filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.9)); }
+
+/* 8. Bold Shadow – bóng đổ đậm, cứng */
+#r-boldshadow:checked ~ .san-dien .anh { filter: drop-shadow(14px 14px 0 rgba(0, 0, 0, 0.95)); }
