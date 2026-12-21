@@ -120,3 +120,21 @@ body {
 
 /* 8. Bold Shadow – bóng đổ đậm, cứng */
 #r-boldshadow:checked ~ .san-dien .anh { filter: drop-shadow(14px 14px 0 rgba(0, 0, 0, 0.95)); }
+
+/* 9. DropShadow – bóng đổ lớn phía dưới */
+#r-dropshadow:checked ~ .san-dien .anh { filter: drop-shadow(0 14px 12px rgba(0, 0, 0, 0.9)); }
+
+/* 10. Blur – làm mờ */
+#r-blur:checked ~ .san-dien .anh { filter: blur(4px); }
+
+/* 11. Wave – gợn sóng bằng bộ lọc SVG */
+#r-wave:checked ~ .san-dien .anh { filter: url(#song); }
+
+/* 12. Mask – mặt nạ mờ dần quanh viền */
+#r-mask:checked ~ .san-dien .anh {
+  -webkit-mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%);
+  mask-image: radial-gradient(ellipse at center, #000 45%, transparent 72%);
+}
+
+/* 13. Alpha – trong suốt */
+#r-alpha:checked ~ .san-dien .anh { filter: opacity(0.35); }
