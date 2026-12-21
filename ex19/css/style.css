@@ -57,3 +57,12 @@ body {
 .khung p:last-child {
   margin-bottom: 0;
 }
+
+/* Từ khóa địa danh: in đậm, hai từ khóa chính tô đỏ */
+.khung strong {
+  font-weight: 700;
+}
+
+.khung .tu-khoa {
+  color: #C62828;
+}
