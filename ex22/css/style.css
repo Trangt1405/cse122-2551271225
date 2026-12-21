@@ -73,3 +73,28 @@ body {
 body.toi .cong-gat .cham {
   transform: translateX(32px);
 }
+
+/* Ba thẻ nội dung */
+.the {
+  margin-bottom: 12px;
+  padding: 13px 18px;
+  background: var(--the);
+  border: 1px solid var(--vien);
+  border-left: 3px solid var(--nhan);
+  border-radius: 8px;
+  transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+.the h2 {
+  margin: 0 0 6px;
+  color: var(--nhan);
+  font-size: 15.5px;
+  transition: color 0.4s ease;
+}
+
+.the p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  opacity: 0.92;
+}
