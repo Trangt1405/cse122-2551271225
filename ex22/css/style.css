@@ -106,3 +106,18 @@ body.toi .cong-gat .cham {
   opacity: 0.6;
   transition: color 0.4s ease;
 }
+
+/* Màn hình hẹp: thu gọn khoảng đệm và cỡ tiêu đề */
+@media (max-width: 480px) {
+  .trang {
+    padding: 16px 12px 24px;
+  }
+
+  .thanh-dau h1 {
+    font-size: 18px;
+  }
+
+  .the {
+    padding: 12px 14px;
+  }
+}
