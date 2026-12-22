@@ -112,3 +112,17 @@ body {
 .khung-noi-dung .dong-giua {
   text-align: center;
 }
+
+/* 4. Cột quảng cáo bên phải */
+.qc {
+  grid-area: qc;
+  padding: 10px 8px;
+  background: #FFFFFF;
+}
+
+.qc img {
+  display: block;
+  width: 100%;
+  max-width: 150px;
+  margin-bottom: 8px;
+}
