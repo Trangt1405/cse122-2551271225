@@ -108,3 +108,39 @@ body {
   font-size: 12px;
   font-weight: 400;
 }
+
+/* Danh sách quyền lợi chiếm hết khoảng trống để nút nằm đáy thẻ */
+.quyen-loi {
+  flex: 1;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+  color: #64748B;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.nut {
+  display: block;
+  padding: 10px 12px;
+  background: #E2E8F0;
+  border-radius: 8px;
+  color: #0F172A;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.25s ease;
+}
+
+.nut:hover {
+  background: #CBD5E1;
+}
+
+.nut-chinh {
+  background: #4F46E5;
+  color: #FFFFFF;
+}
+
+.nut-chinh:hover {
+  background: #4338CA;
+}
