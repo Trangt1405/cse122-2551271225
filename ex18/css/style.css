@@ -91,3 +91,10 @@ body {
   margin-bottom: 2px;
   font-size: 14px;
 }
+
+/* Màn hình nhỏ: nội dung và ảnh xếp thành 1 cột */
+@media (max-width: 600px) {
+  .cot-bai {
+    grid-template-columns: 1fr;
+  }
+}
