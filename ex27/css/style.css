@@ -2,3 +2,9 @@
   height: 175px;
   object-fit: cover;
 }
+
+@media (max-width: 480px) {
+  .card-img-top {
+    height: 150px;
+  }
+}
