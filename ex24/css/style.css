@@ -144,3 +144,15 @@ body {
 .nut-chinh:hover {
   background: #4338CA;
 }
+
+/* Màn hình hẹp: 1 cột, bỏ nhấc cao gói giữa */
+@media (max-width: 768px) {
+  .luoi-goi {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.hot,
+  .plan.hot:hover {
+    transform: none;
+  }
+}
