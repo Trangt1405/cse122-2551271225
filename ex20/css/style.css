@@ -138,3 +138,27 @@ body {
 
 /* 13. Alpha – trong suốt */
 #r-alpha:checked ~ .san-dien .anh { filter: opacity(0.35); }
+
+/* Màn hình hẹp: thu gọn khung ảnh và nút lọc */
+@media (max-width: 480px) {
+  body {
+    padding: 24px 12px;
+  }
+
+  .khung-anh {
+    padding: 10px 10px 14px;
+  }
+
+  .tieu-de-nghe {
+    font-size: 21px;
+  }
+
+  .thanh-nut {
+    gap: 8px;
+  }
+
+  .thanh-nut label {
+    padding: 7px 11px;
+    font-size: 13px;
+  }
+}
