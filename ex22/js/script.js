@@ -10,3 +10,10 @@ function capNhatGat() {
     nutGat.setAttribute("aria-pressed", "false");
   }
 }
+
+nutGat.addEventListener("click", function () {
+  document.body.classList.toggle("toi");
+  capNhatGat();
+});
+
+capNhatGat();
