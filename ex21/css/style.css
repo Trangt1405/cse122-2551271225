@@ -38,12 +38,9 @@ body {
 }
 
 .banner h1 {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 22px;
 }
 
 /* 2. Menu dọc bên trái */
