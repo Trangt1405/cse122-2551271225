@@ -69,3 +69,46 @@ body {
 .menu a:hover {
   background: rgba(255, 255, 255, 0.12);
 }
+
+/* 3. Vùng nội dung chính */
+.main {
+  grid-area: main;
+  padding: 16px 20px 24px;
+  background: #FFFFFF;
+}
+
+.main h2 {
+  margin: 0 0 12px;
+  color: #C62828;
+  font-size: 22px;
+}
+
+.thanh-vang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 26px;
+  margin: 0;
+  padding: 7px 14px;
+  background: #ffe28f;
+  border-radius: 3px;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.khung-noi-dung {
+  margin-top: 16px;
+  padding: 12px 16px 16px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  font-size: 14.5px;
+  line-height: 1.9;
+}
+
+.khung-noi-dung p {
+  margin: 0;
+}
+
+.khung-noi-dung .dong-giua {
+  text-align: center;
+}
