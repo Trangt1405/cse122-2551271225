@@ -16,3 +16,8 @@ form.addEventListener('submit', function (e) {
   ketQua.textContent = 'Đăng ký thành công: ' + hoTen + ' (' + maSv + ' – ' + lop + ') | Kỹ năng: ' + kyNang;
   ketQua.classList.remove('d-none');
 });
+
+form.addEventListener('reset', function () {
+  ketQua.classList.add('d-none');
+  ketQua.textContent = '';
+});
