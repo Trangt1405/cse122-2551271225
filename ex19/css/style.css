@@ -66,3 +66,10 @@ body {
 .khung .tu-khoa {
   color: #C62828;
 }
+
+/* Màn hình nhỏ: ảnh và nội dung xếp thành 1 cột */
+@media (max-width: 600px) {
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+}
