@@ -6,6 +6,7 @@
   --nen-anh: #f1f5f9;
   --bo-goc: 12px;
   --bong-anh: 0 5px 16px rgba(15, 23, 42, 0.2);
+  --vien-focus: #2563eb;
 }
 
 * {
@@ -57,6 +58,11 @@ body {
   box-shadow: var(--bong-anh);
 }
 
+.o-anh:focus-visible {
+  outline: 3px solid var(--vien-focus);
+  outline-offset: 2px;
+}
+
 .o-anh img {
   display: block;
   width: 100%;
@@ -65,7 +71,9 @@ body {
   transition: transform 0.4s ease;
 }
 
-.o-anh:hover img {
+.o-anh:hover img,
+.o-anh:focus img,
+.o-anh:focus-within img {
   transform: scale(1.12);
 }
 
@@ -84,7 +92,9 @@ body {
   pointer-events: none;
 }
 
-.o-anh:hover .lop-phu {
+.o-anh:hover .lop-phu,
+.o-anh:focus .lop-phu,
+.o-anh:focus-within .lop-phu {
   background: linear-gradient(180deg, rgba(0, 0, 0, 0) 34%, rgba(0, 0, 0, 0.78) 100%);
 }
 
@@ -100,3 +110,9 @@ body {
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img,
+  .lop-phu {
+    transition: none;
+  }
+}
