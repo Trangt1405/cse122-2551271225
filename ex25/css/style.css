@@ -1,10 +1,64 @@
-.card-img-top {
-  height: 180px;
+:root {
+  --travel-background: #f8f9fa;
+  --travel-surface: #fff;
+  --travel-text: #212529;
+  --travel-muted: #495057;
+  --travel-border: #ced4da;
+  --travel-accent: #0d6efd;
+  --travel-image-height: 180px;
+}
+
+.travel-page {
+  background-color: var(--travel-background);
+  color: var(--travel-text);
+}
+
+.travel-intro,
+#destinations .card,
+#destination-search {
+  background-color: var(--travel-surface);
+  color: var(--travel-text);
+  border-color: var(--travel-border);
+}
+
+.travel-intro p,
+#destinations .card-text,
+#destination-search::placeholder,
+#destination-status {
+  color: var(--travel-muted);
+}
+
+#destinations .btn-outline {
+  color: var(--travel-accent);
+  border-color: var(--travel-accent);
+}
+
+#destinations .btn-outline:hover,
+#destinations .btn-outline:focus-visible {
+  background-color: var(--travel-accent);
+  color: var(--travel-surface);
+}
+
+#destinations .card-img-top {
+  width: 100%;
+  height: var(--travel-image-height);
   object-fit: cover;
 }
 
 @media (max-width: 480px) {
-  .card-img-top {
-    height: 150px;
+  :root {
+    --travel-image-height: 150px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --travel-background: #14181e;
+    --travel-surface: #222831;
+    --travel-text: #f1f3f5;
+    --travel-muted: #c7ced6;
+    --travel-border: #697483;
+    --travel-accent: #8cb9ff;
   }
 }
