@@ -88,6 +88,7 @@ body {
   float: right;
   width: 135px;
   margin: 0 0 10px 10px;
+  height: auto;
 }
 
 @media (max-width: 640px) {
