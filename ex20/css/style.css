@@ -18,6 +18,11 @@ body {
   pointer-events: none;
 }
 
+.phong-thi-nghiem {
+  min-width: 0;
+  max-width: 100%;
+}
+
 .san-dien {
   display: flex;
   flex-direction: column;
@@ -39,6 +44,7 @@ body {
   width: 100%;
   border-radius: 6px;
   transition: filter 0.4s ease, transform 0.4s ease;
+  height: auto;
 }
 
 /* Chữ nghệ thuật ánh kim */
